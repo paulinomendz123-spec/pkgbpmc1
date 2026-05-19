@@ -5,7 +5,7 @@ Version: 0.1.0
 Authors@R: c(
     person(
       "Benjamín Paulino", "Mendoza Contrwras",
-      email = "jane@example.com",
+      email = "paulinomendz123@gmail.com",
       role = c("aut", "cre")
     )
   )
@@ -15,3 +15,5 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 Config/roxygen2/version: 8.0.0
+Depends: 
+    R (>= 3.5)
