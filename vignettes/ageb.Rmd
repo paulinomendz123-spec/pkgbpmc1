@@ -1,0 +1,25 @@
+---
+title: "Ejemplo de como extraer los agebs"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Ejemplo de como extraer los agebs}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+
+```{r setup}
+library(pkgbpmc1)
+```
+
+
+## Extraer los agebs
+```{r}
+x = pkgbpmc1::ageb
+```

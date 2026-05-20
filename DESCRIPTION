@@ -4,7 +4,7 @@ Title: What the Package Does (Title Case)
 Version: 0.1.0
 Authors@R: c(
     person(
-      "Benjamín Paulino", "Mendoza Contrwras",
+      "Benjamín Paulino", "Mendoza Contreras",
       email = "paulinomendz123@gmail.com",
       role = c("aut", "cre")
     )
@@ -17,3 +17,7 @@ LazyData: true
 Config/roxygen2/version: 8.0.0
 Depends: 
     R (>= 3.5)
+Suggests: 
+    knitr,
+    rmarkdown
+VignetteBuilder: knitr
